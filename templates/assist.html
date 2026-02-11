@@ -1,0 +1,107 @@
+<div class="assist-page">
+    <h2 style="color: #ffffff; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #333333; font-weight: 500; letter-spacing: 1px;">AI ASSISTANT</h2>
+    
+    <div class="assistant-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; height: calc(100vh - 200px);">
+        <div class="chat-section" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; display: flex; flex-direction: column; background: #000000;">
+            <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500;">CHAT WITH ASSISTANT</h3>
+            
+            <div class="chat-messages" style="flex: 1; overflow-y: auto; margin-bottom: 20px; padding-right: 10px;">
+                <div class="message bot" style="border: 1px solid #333333; padding: 15px; border-radius: 8px; margin-bottom: 12px; background: #111111;">
+                    <div style="color: #ffffff; font-weight: 600; margin-bottom: 8px; font-size: 14px;">AI ASSISTANT:</div>
+                    <div style="color: #cccccc; font-weight: 500; line-height: 1.5;">HELLO! I'M YOUR 3D PRINTING ASSISTANT. HOW CAN I HELP YOU TODAY?</div>
+                </div>
+                
+                <div class="message user" style="border: 1px solid #333333; padding: 15px; border-radius: 8px; margin-bottom: 12px; background: #000000; margin-left: 40px;">
+                    <div style="color: #ffffff; font-weight: 600; margin-bottom: 8px; font-size: 14px;">YOU:</div>
+                    <div style="color: #cccccc; font-weight: 500; line-height: 1.5;">MY PRINT KEEPS FAILING AT LAYER 50</div>
+                </div>
+                
+                <div class="message bot" style="border: 1px solid #333333; padding: 15px; border-radius: 8px; margin-bottom: 12px; background: #111111;">
+                    <div style="color: #ffffff; font-weight: 600; margin-bottom: 8px; font-size: 14px;">AI ASSISTANT:</div>
+                    <div style="color: #cccccc; font-weight: 500; line-height: 1.5;">LAYER SEPARATION COULD BE DUE TO TEMPERATURE ISSUES. TRY INCREASING BED TEMPERATURE BY 5°C AND CHECK FOR DRAFTS AROUND THE PRINTER.</div>
+                </div>
+            </div>
+            
+            <div class="chat-input" style="display: flex; gap: 12px;">
+                <input type="text" placeholder="TYPE YOUR QUESTION HERE..." style="flex: 1; padding: 14px; background: #000000; border: 1px solid #333333; border-radius: 6px; color: #ffffff; font-weight: 500;">
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 14px 28px; border-radius: 6px; cursor: pointer; font-weight: 500; transition: all 0.2s;">SEND</button>
+            </div>
+        </div>
+        
+        <div class="tools-section" style="display: flex; flex-direction: column; gap: 20px;">
+            <div class="tool-card" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000;">
+                <h3 style="color: #ffffff; margin-bottom: 15px; font-weight: 500; display: flex; align-items: center; gap: 12px;">
+                    <span style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600;">D</span>
+                    <span>PRINT DIAGNOSIS</span>
+                </h3>
+                <p style="color: #666666; margin-bottom: 20px; font-weight: 500; line-height: 1.5;">UPLOAD A PHOTO OF YOUR FAILED PRINT FOR ANALYSIS</p>
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 12px; border-radius: 6px; width: 100%; cursor: pointer; font-weight: 500; transition: all 0.2s;">UPLOAD IMAGE</button>
+            </div>
+            
+            <div class="tool-card" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000;">
+                <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500; display: flex; align-items: center; gap: 12px;">
+                    <span style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600;">T</span>
+                    <span>TROUBLESHOOTING GUIDE</span>
+                </h3>
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                    <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 14px; border-radius: 6px; text-align: left; cursor: pointer; font-weight: 500; transition: all 0.2s;">LAYER ADHESION ISSUES</button>
+                    <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 14px; border-radius: 6px; text-align: left; cursor: pointer; font-weight: 500; transition: all 0.2s;">STRINGING AND OOZING</button>
+                    <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 14px; border-radius: 6px; text-align: left; cursor: pointer; font-weight: 500; transition: all 0.2s;">BED LEVELING PROBLEMS</button>
+                    <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 14px; border-radius: 6px; text-align: left; cursor: pointer; font-weight: 500; transition: all 0.2s;">EXTRUSION ISSUES</button>
+                </div>
+            </div>
+            
+            <div class="tool-card" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000;">
+                <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500; display: flex; align-items: center; gap: 12px;">
+                    <span style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600;">C</span>
+                    <span>AUTO-CALIBRATION</span>
+                </h3>
+                <p style="color: #666666; margin-bottom: 20px; font-weight: 500;">RUN AUTOMATED CALIBRATION ROUTINES</p>
+                <div style="display: flex; gap: 12px;">
+                    <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 12px; border-radius: 6px; flex: 1; cursor: pointer; font-weight: 500; transition: all 0.2s;">PID TUNING</button>
+                    <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 12px; border-radius: 6px; flex: 1; cursor: pointer; font-weight: 500; transition: all 0.2s;">FLOW CALIBRATION</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .assist-page {
+        animation: fadeIn 0.3s ease-out;
+    }
+    
+    .chat-messages::-webkit-scrollbar {
+        width: 6px;
+    }
+    
+    .chat-messages::-webkit-scrollbar-track {
+        background: #111111;
+    }
+    
+    .chat-messages::-webkit-scrollbar-thumb {
+        background: #333333;
+        border-radius: 3px;
+    }
+    
+    button:hover {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+    
+    input[type="text"] {
+        outline: none;
+        transition: border 0.2s ease;
+    }
+    
+    input[type="text"]:focus {
+        border-color: #ffffff !important;
+    }
+    
+    @media (max-width: 1024px) {
+        .assistant-container {
+            grid-template-columns: 1fr;
+            height: auto;
+        }
+    }
+</style>

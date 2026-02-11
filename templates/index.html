@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Planktoreal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 340vh;
+    background: transparent;
+    font-family: monospace;
+    color: white;
+}
+
+/* VIDEO */
+.bg-video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* TOP NAV */
+.top-nav {
+    position: fixed;
+    top: 2px;
+    left: 2px;
+    right: 2px;
+    height: 52px;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    z-index: 10;
+}
+
+.brand {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    margin-left: 22px;
+    text-decoration: none;
+    color: rgba(255,255,255,0.85);
+}
+
+/* SCROLL INDICATOR */
+.scroll-indicator {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    opacity: 0.7;
+    z-index: 5;
+    animation: bounce 1.4s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translate(-50%,0); }
+    50% { transform: translate(-50%,6px); }
+}
+
+/* FLOATING BOXES */
+.text-box {
+    position: fixed;
+    width: 360px;
+    padding: 26px;
+    border: 2px solid white;
+    background: transparent;
+    opacity: 0;
+    z-index: 3;
+    transition: opacity 0.3s ease;
+}
+
+.left { left: 6%; }
+.right { right: 6%; }
+
+/* CENTER TEXT */
+.center-text {
+    margin-top: 180vh;
+    padding: 0 10px;
+    line-height: 1.8;
+    max-width: 100%;
+}
+
+/* SPLIT ROW */
+.split-row {
+    margin-top: 140px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+
+/* GO TO BUTTON */
+.go-btn {
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    padding: 18px 36px;
+    font-family: monospace;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.go-btn:hover {
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 0 18px rgba(255,255,255,0.6);
+    transform: translateY(-2px);
+}
+
+/* RIGHT TEXT */
+.right-text {
+    max-width: 420px;
+    text-align: right;
+    opacity: 0.9;
+}
+
+/* BOTTOM BAR */
+.bottom-bar {
+    position: fixed;
+    bottom: 2px;
+    left: 2px;
+    right: 2px;
+    height: 36px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(6px);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    opacity: 0.8;
+    z-index: 9;
+}
+</style>
+</head>
+
+<body>
+
+<video class="bg-video" autoplay muted loop playsinline>
+    <source src="{{ url_for('static', filename='bg_blues.mp4') }}" type="video/mp4">
+</video>
+
+<div class="top-nav">
+    <div class="brand">plankto</div>
+    <div class="nav-links">
+        <a href="/about">about us</a>
+        <a href="/docs">the doc</a>
+    </div>
+</div>
+
+<div class="scroll-indicator">scroll ↓</div>
+
+<div id="box1" class="text-box left">
+    placeholder text<br>
+    add more text and this box grows<br>
+    no limit now
+</div>
+
+<div id="box2" class="text-box right">
+    second block<br>
+    expandable content works
+</div>
+
+<div class="center-text">
+    this is where you explain the project in detail.  
+    full width, no box, clean cinematic feel.
+</div>
+
+<div class="split-row">
+    <button class="go-btn" onclick="window.location.href='/mainui'">
+        { go to }
+    </button>
+
+    <div class="right-text">
+        parallel explanation or feature description goes here
+    </div>
+</div>
+
+<div class="bottom-bar">
+    © plankto
+</div>
+
+<script>
+const box1 = document.getElementById("box1");
+const box2 = document.getElementById("box2");
+
+window.addEventListener("scroll", () => {
+    const y = window.scrollY;
+    const vh = window.innerHeight;
+
+    if (y < vh * 0.9) {
+        const p = y / (vh * 0.9);
+        box1.style.opacity = Math.min(1, p * 1.2);
+        box1.style.top = `${vh * 0.6 - p * vh * 0.6}px`;
+        box1.style.borderColor = `rgba(255,255,255,${1 - p})`;
+    } else box1.style.opacity = 0;
+
+    if (y > vh * 0.6 && y < vh * 1.5) {
+        const p = (y - vh * 0.6) / (vh * 0.9);
+        box2.style.opacity = Math.min(1, p * 1.2);
+        box2.style.top = `${vh * 0.6 - p * vh * 0.6}px`;
+        box2.style.borderColor = `rgba(255,255,255,${1 - p})`;
+    } else box2.style.opacity = 0;
+});
+</script>
+
+</body>
+</html>

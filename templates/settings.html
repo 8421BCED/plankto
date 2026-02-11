@@ -1,0 +1,214 @@
+<div class="settings-page">
+    <h2 style="color: #ffffff; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #333333; font-weight: 500; letter-spacing: 1px;">PRINTER SETTINGS</h2>
+    
+    <div class="settings-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px;">
+        <div class="settings-section" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000;">
+            <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500; display: flex; align-items: center; gap: 12px;">
+                <span style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600;">T</span>
+                <span>TEMPERATURE SETTINGS</span>
+            </h3>
+            
+            <div class="setting-item" style="margin-bottom: 20px;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 12px;">
+                    <span style="color: #ffffff; font-weight: 500;">NOZZLE TEMPERATURE</span>
+                    <span style="color: #ffffff; font-weight: 600;" id="nozzleTemp">215°C</span>
+                </div>
+                <input type="range" min="180" max="280" value="215" style="width: 100%;" oninput="document.getElementById('nozzleTemp').textContent = this.value + '°C'">
+            </div>
+            
+            <div class="setting-item" style="margin-bottom: 20px;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 12px;">
+                    <span style="color: #ffffff; font-weight: 500;">BED TEMPERATURE</span>
+                    <span style="color: #ffffff; font-weight: 600;" id="bedTemp">60°C</span>
+                </div>
+                <input type="range" min="20" max="120" value="60" style="width: 100%;" oninput="document.getElementById('bedTemp').textContent = this.value + '°C'">
+            </div>
+        </div>
+        
+        <div class="settings-section" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000;">
+            <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500; display: flex; align-items: center; gap: 12px;">
+                <span style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600;">S</span>
+                <span>SPEED SETTINGS</span>
+            </h3>
+            
+            <div class="setting-item" style="margin-bottom: 20px;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 12px;">
+                    <span style="color: #ffffff; font-weight: 500;">PRINT SPEED</span>
+                    <span style="color: #ffffff; font-weight: 600;" id="printSpeed">60%</span>
+                </div>
+                <input type="range" min="20" max="150" value="60" style="width: 100%;" oninput="document.getElementById('printSpeed').textContent = this.value + '%'">
+            </div>
+            
+            <div class="setting-item" style="margin-bottom: 20px;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 12px;">
+                    <span style="color: #ffffff; font-weight: 500;">TRAVEL SPEED</span>
+                    <span style="color: #ffffff; font-weight: 600;" id="travelSpeed">120%</span>
+                </div>
+                <input type="range" min="50" max="200" value="120" style="width: 100%;" oninput="document.getElementById('travelSpeed').textContent = this.value + '%'">
+            </div>
+        </div>
+        
+        <div class="settings-section" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000; grid-column: 1 / -1;">
+            <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500; display: flex; align-items: center; gap: 12px;">
+                <span style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600;">A</span>
+                <span>ADVANCED SETTINGS</span>
+            </h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div class="toggle-setting">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="color: #ffffff; font-weight: 500;">RETRACTION</span>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="toggle-setting">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="color: #ffffff; font-weight: 500;">COOLING FAN</span>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="toggle-setting">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="color: #ffffff; font-weight: 500;">AUTO BED LEVELING</span>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="toggle-setting">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="color: #ffffff; font-weight: 500;">POWER LOSS RECOVERY</span>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="settings-section" style="border: 1px solid #333333; border-radius: 8px; padding: 25px; background: #000000; grid-column: 1 / -1;">
+            <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500;">CONNECTION SETTINGS</h3>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 200px;">
+                    <div style="color: #ffffff; margin-bottom: 10px; font-weight: 500;">PRINTER IP ADDRESS</div>
+                    <input type="text" value="192.168.1.100" style="width: 100%; padding: 12px; background: #000000; border: 1px solid #333333; border-radius: 6px; color: #ffffff; font-weight: 500;">
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <div style="color: #ffffff; margin-bottom: 10px; font-weight: 500;">PORT</div>
+                    <input type="text" value="8080" style="width: 100%; padding: 12px; background: #000000; border: 1px solid #333333; border-radius: 6px; color: #ffffff; font-weight: 500;">
+                </div>
+                <div style="flex: 1; min-width: 200px;">
+                    <div style="color: #ffffff; margin-bottom: 10px; font-weight: 500;">API KEY</div>
+                    <input type="password" value="********" style="width: 100%; padding: 12px; background: #000000; border: 1px solid #333333; border-radius: 6px; color: #ffffff; font-weight: 500;">
+                </div>
+            </div>
+            <div style="margin-top: 25px;">
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 12px 36px; border-radius: 6px; cursor: pointer; margin-right: 12px; font-weight: 500; transition: all 0.2s;">SAVE SETTINGS</button>
+                <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 12px 36px; border-radius: 6px; cursor: pointer; font-weight: 500; transition: all 0.2s;">RESTORE DEFAULTS</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .settings-page {
+        animation: fadeIn 0.3s ease-out;
+    }
+    
+    input[type="range"] {
+        -webkit-appearance: none;
+        height: 6px;
+        background: #333333;
+        border-radius: 3px;
+        outline: none;
+    }
+    
+    input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 20px;
+        height: 20px;
+        background: #ffffff;
+        border-radius: 50%;
+        cursor: pointer;
+        border: 1px solid #333333;
+    }
+    
+    input[type="text"], input[type="password"] {
+        outline: none;
+        transition: border 0.2s ease;
+    }
+    
+    input[type="text"]:focus, input[type="password"]:focus {
+        border-color: #ffffff !important;
+    }
+    
+    /* Toggle Switch */
+    .switch {
+        position: relative;
+        display: inline-block;
+        width: 50px;
+        height: 26px;
+    }
+    
+    .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+    
+    .slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #333333;
+        transition: .2s;
+        border-radius: 34px;
+        border: 1px solid #444444;
+    }
+    
+    .slider:before {
+        position: absolute;
+        content: "";
+        height: 18px;
+        width: 18px;
+        left: 4px;
+        bottom: 3px;
+        background-color: #ffffff;
+        transition: .2s;
+        border-radius: 50%;
+    }
+    
+    input:checked + .slider {
+        background-color: #000000;
+        border-color: #ffffff;
+    }
+    
+    input:checked + .slider:before {
+        transform: translateX(24px);
+    }
+    
+    button:hover {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+    
+    @media (max-width: 768px) {
+        .settings-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

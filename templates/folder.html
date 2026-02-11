@@ -1,0 +1,126 @@
+<div class="folder-page">
+    <h2 style="color: #ffffff; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #333333; font-weight: 500; letter-spacing: 1px;">FILE MANAGER</h2>
+    
+    <div style="display: flex; gap: 15px; margin-bottom: 25px; flex-wrap: wrap;">
+        <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 12px 24px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 8px; font-weight: 500; transition: all 0.2s;">
+            <span>UPLOAD</span>
+        </button>
+        <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 12px 24px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 8px; font-weight: 500; transition: all 0.2s;">
+            <span>NEW FOLDER</span>
+        </button>
+        <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 12px 24px; border-radius: 6px; cursor: pointer; display: flex; align-items: center; gap: 8px; font-weight: 500; transition: all 0.2s;">
+            <span>REFRESH</span>
+        </button>
+    </div>
+    
+    <div class="files-table" style="border: 1px solid #333333; border-radius: 8px; overflow: hidden; background: #000000;">
+        <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 18px; border-bottom: 1px solid #333333; background: #111111;">
+            <div style="color: #ffffff; font-weight: 600; font-size: 14px;">FILENAME</div>
+            <div style="color: #ffffff; font-weight: 600; font-size: 14px;">SIZE</div>
+            <div style="color: #ffffff; font-weight: 600; font-size: 14px;">MODIFIED</div>
+            <div style="color: #ffffff; font-weight: 600; font-size: 14px;">ACTIONS</div>
+        </div>
+        
+        <div class="file-row" style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 18px; border-bottom: 1px solid #333333; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 500;">F</div>
+                <div>
+                    <div style="color: #ffffff; font-weight: 500;">BENCHY.GCODE</div>
+                    <div style="color: #666666; font-size: 12px; font-weight: 500;">3D BENCHY TEST</div>
+                </div>
+            </div>
+            <div style="color: #aaaaaa; font-weight: 500;">15.2 MB</div>
+            <div style="color: #aaaaaa; font-weight: 500;">2024-01-15</div>
+            <div style="display: flex; gap: 8px;">
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">PRINT</button>
+                <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">DELETE</button>
+            </div>
+        </div>
+        
+        <div class="file-row" style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 18px; border-bottom: 1px solid #333333; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 500;">F</div>
+                <div>
+                    <div style="color: #ffffff; font-weight: 500;">CUBE_V2.GCODE</div>
+                    <div style="color: #666666; font-size: 12px; font-weight: 500;">CALIBRATION CUBE</div>
+                </div>
+            </div>
+            <div style="color: #aaaaaa; font-weight: 500;">8.7 MB</div>
+            <div style="color: #aaaaaa; font-weight: 500;">2024-01-14</div>
+            <div style="display: flex; gap: 8px;">
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">PRINT</button>
+                <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">DELETE</button>
+            </div>
+        </div>
+        
+        <div class="file-row" style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 18px; border-bottom: 1px solid #333333; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 500;">F</div>
+                <div>
+                    <div style="color: #ffffff; font-weight: 500;">PROJECTS</div>
+                    <div style="color: #666666; font-size: 12px; font-weight: 500;">FOLDER</div>
+                </div>
+            </div>
+            <div style="color: #aaaaaa; font-weight: 500;">125 MB</div>
+            <div style="color: #aaaaaa; font-weight: 500;">2024-01-10</div>
+            <div>
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">OPEN</button>
+            </div>
+        </div>
+        
+        <div class="file-row" style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; padding: 18px; border-bottom: 1px solid #333333; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 32px; height: 32px; border: 1px solid #333333; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 500;">F</div>
+                <div>
+                    <div style="color: #ffffff; font-weight: 500;">VASE_MODE.GCODE</div>
+                    <div style="color: #666666; font-size: 12px; font-weight: 500;">SPIRAL VASE</div>
+                </div>
+            </div>
+            <div style="color: #aaaaaa; font-weight: 500;">12.4 MB</div>
+            <div style="color: #aaaaaa; font-weight: 500;">2024-01-08</div>
+            <div style="display: flex; gap: 8px;">
+                <button style="background: #000000; color: #ffffff; border: 1px solid #ffffff; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">PRINT</button>
+                <button style="background: #000000; color: #ffffff; border: 1px solid #333333; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: 500; font-size: 12px; transition: all 0.2s;">DELETE</button>
+            </div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 30px; border: 1px solid #333333; padding: 25px; border-radius: 8px; background: #000000;">
+        <h3 style="color: #ffffff; margin-bottom: 20px; font-weight: 500;">STORAGE STATUS</h3>
+        <div style="margin-bottom: 15px;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                <span style="color: #ffffff; font-weight: 500;">USED: 165.3 MB</span>
+                <span style="color: #666666; font-weight: 500;">TOTAL: 1 GB</span>
+            </div>
+            <div style="height: 8px; background: #111111; border-radius: 4px; overflow: hidden;">
+                <div style="width: 16.5%; height: 100%; background: #ffffff;"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .folder-page {
+        animation: fadeIn 0.3s ease-out;
+    }
+    
+    .file-row:hover {
+        background: #111111 !important;
+    }
+    
+    button:hover {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+    
+    @media (max-width: 768px) {
+        .files-table {
+            overflow-x: auto;
+        }
+        
+        .file-row, .files-table > div:first-child {
+            grid-template-columns: 200px 100px 100px 150px;
+            min-width: 550px;
+        }
+    }
+</style>
